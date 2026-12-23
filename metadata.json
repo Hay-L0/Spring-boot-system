@@ -1,0 +1,6 @@
+{
+  "name": "Employee Management System",
+  "description": "A simple, portfolio-inspired RESTful Employee Management System and Spring Boot API workbench featuring live GET/POST/PUT/DELETE request testing, JSON inspection, and copy-ready Java Spring Boot source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
